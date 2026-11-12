@@ -1,0 +1,1196 @@
+{
+  "results": {
+    "1440x860": {
+      "viewport": {
+        "width": 1440,
+        "height": 860,
+        "dpr": 1
+      },
+      "page": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 860,
+        "clientHeight": 860,
+        "horizontalOverflow": false,
+        "verticalScroll": false
+      },
+      "card": {
+        "rect": {
+          "top": 119,
+          "bottom": 741,
+          "left": 195,
+          "right": 1245,
+          "width": 1050,
+          "height": 622
+        },
+        "clientHeight": 620,
+        "scrollHeight": 620,
+        "fits": true,
+        "overflow": "hidden"
+      },
+      "formSlide": {
+        "rect": {
+          "top": 120,
+          "bottom": 740,
+          "left": 720,
+          "right": 1244,
+          "width": 524,
+          "height": 620
+        },
+        "clientHeight": 620,
+        "scrollHeight": 620
+      },
+      "form": {
+        "rect": {
+          "top": 184,
+          "bottom": 682,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 498
+        },
+        "clientHeight": 498,
+        "scrollHeight": 498,
+        "fits": true
+      },
+      "formElement": {
+        "rect": {
+          "top": 260,
+          "bottom": 646,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 386
+        },
+        "clientHeight": 386,
+        "scrollHeight": 386
+      },
+      "heading": {
+        "rect": {
+          "top": 184,
+          "bottom": 220,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 36
+        },
+        "visibleInCard": true,
+        "fontSize": "30px"
+      },
+      "selector": {
+        "rect": {
+          "top": 136,
+          "bottom": 170,
+          "left": 1085,
+          "right": 1228,
+          "width": 143,
+          "height": 34
+        },
+        "overlapsHeading": false
+      },
+      "requirements": {
+        "rect": {
+          "top": 512,
+          "bottom": 586,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 74
+        },
+        "widthVsForm": 1,
+        "gridColumns": "185px 185px",
+        "listRect": {
+          "top": 541,
+          "bottom": 577,
+          "left": 793,
+          "right": 1171,
+          "width": 378,
+          "height": 36
+        },
+        "text": "Password requirements\n\nAt least 8 characters\n— Not met\nAt least one letter\n— Not met\nAt least one number\n— Not met\nAt least one special character\n— Not met"
+      },
+      "submit": {
+        "rect": {
+          "top": 600,
+          "bottom": 646,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 46
+        },
+        "visibleInCard": true,
+        "name": "Create Account"
+      },
+      "signIn": {
+        "rect": {
+          "top": 663,
+          "bottom": 680,
+          "left": 1046.5,
+          "right": 1092.4,
+          "width": 45.9,
+          "height": 17
+        },
+        "visibleInCard": true,
+        "name": "Sign in"
+      },
+      "grids": [
+        "192px 192px",
+        "192px 192px"
+      ],
+      "inputs": [
+        {
+          "id": "register-name",
+          "rect": {
+            "top": 284,
+            "bottom": 330,
+            "left": 782,
+            "right": 974,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-email",
+          "rect": {
+            "top": 284,
+            "bottom": 330,
+            "left": 990,
+            "right": 1182,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-phone",
+          "rect": {
+            "top": 368,
+            "bottom": 414,
+            "left": 782,
+            "right": 1182,
+            "width": 400,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-password",
+          "rect": {
+            "top": 452,
+            "bottom": 498,
+            "left": 782,
+            "right": 974,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-confirm-password",
+          "rect": {
+            "top": 452,
+            "bottom": 498,
+            "left": 990,
+            "right": 1182,
+            "width": 192,
+            "height": 46
+          }
+        }
+      ],
+      "missingFields": []
+    },
+    "1440x900": {
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "page": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 900,
+        "clientHeight": 900,
+        "horizontalOverflow": false,
+        "verticalScroll": false
+      },
+      "card": {
+        "rect": {
+          "top": 139,
+          "bottom": 761,
+          "left": 195,
+          "right": 1245,
+          "width": 1050,
+          "height": 622
+        },
+        "clientHeight": 620,
+        "scrollHeight": 620,
+        "fits": true,
+        "overflow": "hidden"
+      },
+      "formSlide": {
+        "rect": {
+          "top": 140,
+          "bottom": 760,
+          "left": 720,
+          "right": 1244,
+          "width": 524,
+          "height": 620
+        },
+        "clientHeight": 620,
+        "scrollHeight": 620
+      },
+      "form": {
+        "rect": {
+          "top": 204,
+          "bottom": 702,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 498
+        },
+        "clientHeight": 498,
+        "scrollHeight": 498,
+        "fits": true
+      },
+      "formElement": {
+        "rect": {
+          "top": 280,
+          "bottom": 666,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 386
+        },
+        "clientHeight": 386,
+        "scrollHeight": 386
+      },
+      "heading": {
+        "rect": {
+          "top": 204,
+          "bottom": 240,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 36
+        },
+        "visibleInCard": true,
+        "fontSize": "30px"
+      },
+      "selector": {
+        "rect": {
+          "top": 156,
+          "bottom": 190,
+          "left": 1085,
+          "right": 1228,
+          "width": 143,
+          "height": 34
+        },
+        "overlapsHeading": false
+      },
+      "requirements": {
+        "rect": {
+          "top": 532,
+          "bottom": 606,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 74
+        },
+        "widthVsForm": 1,
+        "gridColumns": "185px 185px",
+        "listRect": {
+          "top": 561,
+          "bottom": 597,
+          "left": 793,
+          "right": 1171,
+          "width": 378,
+          "height": 36
+        },
+        "text": "Password requirements\n\nAt least 8 characters\n— Not met\nAt least one letter\n— Not met\nAt least one number\n— Not met\nAt least one special character\n— Not met"
+      },
+      "submit": {
+        "rect": {
+          "top": 620,
+          "bottom": 666,
+          "left": 782,
+          "right": 1182,
+          "width": 400,
+          "height": 46
+        },
+        "visibleInCard": true,
+        "name": "Create Account"
+      },
+      "signIn": {
+        "rect": {
+          "top": 683,
+          "bottom": 700,
+          "left": 1046.5,
+          "right": 1092.4,
+          "width": 45.9,
+          "height": 17
+        },
+        "visibleInCard": true,
+        "name": "Sign in"
+      },
+      "grids": [
+        "192px 192px",
+        "192px 192px"
+      ],
+      "inputs": [
+        {
+          "id": "register-name",
+          "rect": {
+            "top": 304,
+            "bottom": 350,
+            "left": 782,
+            "right": 974,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-email",
+          "rect": {
+            "top": 304,
+            "bottom": 350,
+            "left": 990,
+            "right": 1182,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-phone",
+          "rect": {
+            "top": 388,
+            "bottom": 434,
+            "left": 782,
+            "right": 1182,
+            "width": 400,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-password",
+          "rect": {
+            "top": 472,
+            "bottom": 518,
+            "left": 782,
+            "right": 974,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-confirm-password",
+          "rect": {
+            "top": 472,
+            "bottom": 518,
+            "left": 990,
+            "right": 1182,
+            "width": 192,
+            "height": 46
+          }
+        }
+      ],
+      "missingFields": []
+    },
+    "1024x768": {
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "page": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "scrollHeight": 768,
+        "clientHeight": 768,
+        "horizontalOverflow": false,
+        "verticalScroll": false
+      },
+      "card": {
+        "rect": {
+          "top": 73,
+          "bottom": 695,
+          "left": 24,
+          "right": 1000,
+          "width": 976,
+          "height": 622
+        },
+        "clientHeight": 620,
+        "scrollHeight": 620,
+        "fits": true,
+        "overflow": "hidden"
+      },
+      "formSlide": {
+        "rect": {
+          "top": 74,
+          "bottom": 694,
+          "left": 512,
+          "right": 999,
+          "width": 487,
+          "height": 620
+        },
+        "clientHeight": 620,
+        "scrollHeight": 620
+      },
+      "form": {
+        "rect": {
+          "top": 138,
+          "bottom": 636,
+          "left": 555.5,
+          "right": 955.5,
+          "width": 400,
+          "height": 498
+        },
+        "clientHeight": 498,
+        "scrollHeight": 498,
+        "fits": true
+      },
+      "formElement": {
+        "rect": {
+          "top": 214,
+          "bottom": 600,
+          "left": 555.5,
+          "right": 955.5,
+          "width": 400,
+          "height": 386
+        },
+        "clientHeight": 386,
+        "scrollHeight": 386
+      },
+      "heading": {
+        "rect": {
+          "top": 138,
+          "bottom": 174,
+          "left": 555.5,
+          "right": 955.5,
+          "width": 400,
+          "height": 36
+        },
+        "visibleInCard": true,
+        "fontSize": "30px"
+      },
+      "selector": {
+        "rect": {
+          "top": 90,
+          "bottom": 124,
+          "left": 840,
+          "right": 983,
+          "width": 143,
+          "height": 34
+        },
+        "overlapsHeading": false
+      },
+      "requirements": {
+        "rect": {
+          "top": 466,
+          "bottom": 540,
+          "left": 555.5,
+          "right": 955.5,
+          "width": 400,
+          "height": 74
+        },
+        "widthVsForm": 1,
+        "gridColumns": "185px 185px",
+        "listRect": {
+          "top": 495,
+          "bottom": 531,
+          "left": 566.5,
+          "right": 944.5,
+          "width": 378,
+          "height": 36
+        },
+        "text": "Password requirements\n\nAt least 8 characters\n— Not met\nAt least one letter\n— Not met\nAt least one number\n— Not met\nAt least one special character\n— Not met"
+      },
+      "submit": {
+        "rect": {
+          "top": 554,
+          "bottom": 600,
+          "left": 555.5,
+          "right": 955.5,
+          "width": 400,
+          "height": 46
+        },
+        "visibleInCard": true,
+        "name": "Create Account"
+      },
+      "signIn": {
+        "rect": {
+          "top": 617,
+          "bottom": 634,
+          "left": 820,
+          "right": 865.9,
+          "width": 45.9,
+          "height": 17
+        },
+        "visibleInCard": true,
+        "name": "Sign in"
+      },
+      "grids": [
+        "192px 192px",
+        "192px 192px"
+      ],
+      "inputs": [
+        {
+          "id": "register-name",
+          "rect": {
+            "top": 238,
+            "bottom": 284,
+            "left": 555.5,
+            "right": 747.5,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-email",
+          "rect": {
+            "top": 238,
+            "bottom": 284,
+            "left": 763.5,
+            "right": 955.5,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-phone",
+          "rect": {
+            "top": 322,
+            "bottom": 368,
+            "left": 555.5,
+            "right": 955.5,
+            "width": 400,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-password",
+          "rect": {
+            "top": 406,
+            "bottom": 452,
+            "left": 555.5,
+            "right": 747.5,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-confirm-password",
+          "rect": {
+            "top": 406,
+            "bottom": 452,
+            "left": 763.5,
+            "right": 955.5,
+            "width": 192,
+            "height": 46
+          }
+        }
+      ],
+      "missingFields": []
+    },
+    "768x1024": {
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1
+      },
+      "page": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "scrollHeight": 1024,
+        "clientHeight": 1024,
+        "horizontalOverflow": false,
+        "verticalScroll": false
+      },
+      "card": {
+        "rect": {
+          "top": 217,
+          "bottom": 807,
+          "left": 24,
+          "right": 744,
+          "width": 720,
+          "height": 590
+        },
+        "clientHeight": 588,
+        "scrollHeight": 588,
+        "fits": true,
+        "overflow": "hidden"
+      },
+      "formSlide": {
+        "rect": {
+          "top": 218,
+          "bottom": 806,
+          "left": 25,
+          "right": 743,
+          "width": 718,
+          "height": 588
+        },
+        "clientHeight": 588,
+        "scrollHeight": 588
+      },
+      "form": {
+        "rect": {
+          "top": 242,
+          "bottom": 782,
+          "left": 184,
+          "right": 584,
+          "width": 400,
+          "height": 540
+        },
+        "clientHeight": 540,
+        "scrollHeight": 540,
+        "fits": true
+      },
+      "formElement": {
+        "rect": {
+          "top": 360,
+          "bottom": 746,
+          "left": 184,
+          "right": 584,
+          "width": 400,
+          "height": 386
+        },
+        "clientHeight": 386,
+        "scrollHeight": 386
+      },
+      "heading": {
+        "rect": {
+          "top": 284,
+          "bottom": 320,
+          "left": 184,
+          "right": 584,
+          "width": 400,
+          "height": 36
+        },
+        "visibleInCard": true,
+        "fontSize": "30px"
+      },
+      "selector": {
+        "rect": {
+          "top": 234,
+          "bottom": 268,
+          "left": 584,
+          "right": 727,
+          "width": 143,
+          "height": 34
+        },
+        "overlapsHeading": false
+      },
+      "requirements": {
+        "rect": {
+          "top": 612,
+          "bottom": 686,
+          "left": 184,
+          "right": 584,
+          "width": 400,
+          "height": 74
+        },
+        "widthVsForm": 1,
+        "gridColumns": "185px 185px",
+        "listRect": {
+          "top": 641,
+          "bottom": 677,
+          "left": 195,
+          "right": 573,
+          "width": 378,
+          "height": 36
+        },
+        "text": "Password requirements\n\nAt least 8 characters\n— Not met\nAt least one letter\n— Not met\nAt least one number\n— Not met\nAt least one special character\n— Not met"
+      },
+      "submit": {
+        "rect": {
+          "top": 700,
+          "bottom": 746,
+          "left": 184,
+          "right": 584,
+          "width": 400,
+          "height": 46
+        },
+        "visibleInCard": true,
+        "name": "Create Account"
+      },
+      "signIn": {
+        "rect": {
+          "top": 763,
+          "bottom": 780,
+          "left": 448.5,
+          "right": 494.4,
+          "width": 45.9,
+          "height": 17
+        },
+        "visibleInCard": true,
+        "name": "Sign in"
+      },
+      "grids": [
+        "192px 192px",
+        "192px 192px"
+      ],
+      "inputs": [
+        {
+          "id": "register-name",
+          "rect": {
+            "top": 384,
+            "bottom": 430,
+            "left": 184,
+            "right": 376,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-email",
+          "rect": {
+            "top": 384,
+            "bottom": 430,
+            "left": 392,
+            "right": 584,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-phone",
+          "rect": {
+            "top": 468,
+            "bottom": 514,
+            "left": 184,
+            "right": 584,
+            "width": 400,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-password",
+          "rect": {
+            "top": 552,
+            "bottom": 598,
+            "left": 184,
+            "right": 376,
+            "width": 192,
+            "height": 46
+          }
+        },
+        {
+          "id": "register-confirm-password",
+          "rect": {
+            "top": 552,
+            "bottom": 598,
+            "left": 392,
+            "right": 584,
+            "width": 192,
+            "height": 46
+          }
+        }
+      ],
+      "missingFields": []
+    },
+    "390x844": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "page": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 844,
+        "clientHeight": 844,
+        "horizontalOverflow": false,
+        "verticalScroll": false
+      },
+      "card": {
+        "rect": {
+          "top": 77,
+          "bottom": 767,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 690
+        },
+        "clientHeight": 688,
+        "scrollHeight": 688,
+        "fits": true,
+        "overflow": "hidden"
+      },
+      "formSlide": {
+        "rect": {
+          "top": 78,
+          "bottom": 766,
+          "left": 17,
+          "right": 373,
+          "width": 356,
+          "height": 688
+        },
+        "clientHeight": 688,
+        "scrollHeight": 688
+      },
+      "form": {
+        "rect": {
+          "top": 92,
+          "bottom": 752,
+          "left": 37,
+          "right": 353,
+          "width": 316,
+          "height": 660
+        },
+        "clientHeight": 660,
+        "scrollHeight": 660,
+        "fits": true
+      },
+      "formElement": {
+        "rect": {
+          "top": 192,
+          "bottom": 720,
+          "left": 37,
+          "right": 353,
+          "width": 316,
+          "height": 528
+        },
+        "clientHeight": 528,
+        "scrollHeight": 528
+      },
+      "heading": {
+        "rect": {
+          "top": 130,
+          "bottom": 158,
+          "left": 37,
+          "right": 353,
+          "width": 316,
+          "height": 28
+        },
+        "visibleInCard": true,
+        "fontSize": "20px"
+      },
+      "selector": {
+        "rect": {
+          "top": 90,
+          "bottom": 124,
+          "left": 218,
+          "right": 361,
+          "width": 143,
+          "height": 34
+        },
+        "overlapsHeading": false
+      },
+      "requirements": {
+        "rect": {
+          "top": 572,
+          "bottom": 662,
+          "left": 37,
+          "right": 353,
+          "width": 316,
+          "height": 90
+        },
+        "widthVsForm": 1,
+        "gridColumns": "143px 143px",
+        "listRect": {
+          "top": 601,
+          "bottom": 653,
+          "left": 48,
+          "right": 342,
+          "width": 294,
+          "height": 52
+        },
+        "text": "Password requirements\n\nAt least 8 characters\n— Not met\nAt least one letter\n— Not met\nAt least one number\n— Not met\nAt least one special character\n— Not met"
+      },
+      "submit": {
+        "rect": {
+          "top": 674,
+          "bottom": 720,
+          "left": 37,
+          "right": 353,
+          "width": 316,
+          "height": 46
+        },
+        "visibleInCard": true,
+        "name": "Create Account"
+      },
+      "signIn": {
+        "rect": {
+          "top": 733,
+          "bottom": 750,
+          "left": 259.5,
+          "right": 305.4,
+          "width": 45.9,
+          "height": 17
+        },
+        "visibleInCard": true,
+        "name": "Sign in"
+      },
+      "grids": [
+        "316px",
+        "316px"
+      ],
+      "inputs": [
+        {
+          "id": "register-name",
+          "rect": {
+            "top": 212,
+            "bottom": 256,
+            "left": 37,
+            "right": 353,
+            "width": 316,
+            "height": 44
+          }
+        },
+        {
+          "id": "register-email",
+          "rect": {
+            "top": 288,
+            "bottom": 332,
+            "left": 37,
+            "right": 353,
+            "width": 316,
+            "height": 44
+          }
+        },
+        {
+          "id": "register-phone",
+          "rect": {
+            "top": 364,
+            "bottom": 408,
+            "left": 37,
+            "right": 353,
+            "width": 316,
+            "height": 44
+          }
+        },
+        {
+          "id": "register-password",
+          "rect": {
+            "top": 440,
+            "bottom": 484,
+            "left": 37,
+            "right": 353,
+            "width": 316,
+            "height": 44
+          }
+        },
+        {
+          "id": "register-confirm-password",
+          "rect": {
+            "top": 516,
+            "bottom": 560,
+            "left": 37,
+            "right": 353,
+            "width": 316,
+            "height": 44
+          }
+        }
+      ],
+      "missingFields": []
+    },
+    "360x800": {
+      "viewport": {
+        "width": 360,
+        "height": 800,
+        "dpr": 1
+      },
+      "page": {
+        "scrollWidth": 360,
+        "clientWidth": 360,
+        "scrollHeight": 800,
+        "clientHeight": 800,
+        "horizontalOverflow": false,
+        "verticalScroll": false
+      },
+      "card": {
+        "rect": {
+          "top": 55,
+          "bottom": 745,
+          "left": 16,
+          "right": 344,
+          "width": 328,
+          "height": 690
+        },
+        "clientHeight": 688,
+        "scrollHeight": 688,
+        "fits": true,
+        "overflow": "hidden"
+      },
+      "formSlide": {
+        "rect": {
+          "top": 56,
+          "bottom": 744,
+          "left": 17,
+          "right": 343,
+          "width": 326,
+          "height": 688
+        },
+        "clientHeight": 688,
+        "scrollHeight": 688
+      },
+      "form": {
+        "rect": {
+          "top": 70,
+          "bottom": 730,
+          "left": 37,
+          "right": 323,
+          "width": 286,
+          "height": 660
+        },
+        "clientHeight": 660,
+        "scrollHeight": 660,
+        "fits": true
+      },
+      "formElement": {
+        "rect": {
+          "top": 170,
+          "bottom": 698,
+          "left": 37,
+          "right": 323,
+          "width": 286,
+          "height": 528
+        },
+        "clientHeight": 528,
+        "scrollHeight": 528
+      },
+      "heading": {
+        "rect": {
+          "top": 108,
+          "bottom": 136,
+          "left": 37,
+          "right": 323,
+          "width": 286,
+          "height": 28
+        },
+        "visibleInCard": true,
+        "fontSize": "20px"
+      },
+      "selector": {
+        "rect": {
+          "top": 68,
+          "bottom": 102,
+          "left": 188,
+          "right": 331,
+          "width": 143,
+          "height": 34
+        },
+        "overlapsHeading": false
+      },
+      "requirements": {
+        "rect": {
+          "top": 550,
+          "bottom": 640,
+          "left": 37,
+          "right": 323,
+          "width": 286,
+          "height": 90
+        },
+        "widthVsForm": 1,
+        "gridColumns": "128px 128px",
+        "listRect": {
+          "top": 579,
+          "bottom": 631,
+          "left": 48,
+          "right": 312,
+          "width": 264,
+          "height": 52
+        },
+        "text": "Password requirements\n\nAt least 8 characters\n— Not met\nAt least one letter\n— Not met\nAt least one number\n— Not met\nAt least one special character\n— Not met"
+      },
+      "submit": {
+        "rect": {
+          "top": 652,
+          "bottom": 698,
+          "left": 37,
+          "right": 323,
+          "width": 286,
+          "height": 46
+        },
+        "visibleInCard": true,
+        "name": "Create Account"
+      },
+      "signIn": {
+        "rect": {
+          "top": 711,
+          "bottom": 728,
+          "left": 244.5,
+          "right": 290.4,
+          "width": 45.9,
+          "height": 17
+        },
+        "visibleInCard": true,
+        "name": "Sign in"
+      },
+      "grids": [
+        "286px",
+        "286px"
+      ],
+      "inputs": [
+        {
+          "id": "register-name",
+          "rect": {
+            "top": 190,
+            "bottom": 234,
+            "left": 37,
+            "right": 323,
+            "width": 286,
+            "height": 44
+          }
+        },
+        {
+          "id": "register-email",
+          "rect": {
+            "top": 266,
+            "bottom": 310,
+            "left": 37,
+            "right": 323,
+            "width": 286,
+            "height": 44
+          }
+        },
+        {
+          "id": "register-phone",
+          "rect": {
+            "top": 342,
+            "bottom": 386,
+            "left": 37,
+            "right": 323,
+            "width": 286,
+            "height": 44
+          }
+        },
+        {
+          "id": "register-password",
+          "rect": {
+            "top": 418,
+            "bottom": 462,
+            "left": 37,
+            "right": 323,
+            "width": 286,
+            "height": 44
+          }
+        },
+        {
+          "id": "register-confirm-password",
+          "rect": {
+            "top": 494,
+            "bottom": 538,
+            "left": 37,
+            "right": 323,
+            "width": 286,
+            "height": 44
+          }
+        }
+      ],
+      "missingFields": []
+    }
+  },
+  "passwordChecks": {
+    "weakChecks": {
+      "metCount": 1,
+      "text": "Password requirements\n\nAt least 8 characters\n— Not met\nAt least one letter\n— Met\nAt least one number\n— Not met\nAt least one special character\n— Not met"
+    },
+    "strongChecks": {
+      "metCount": 4,
+      "text": "Password requirements\n\nAt least 8 characters\n— Met\nAt least one letter\n— Met\nAt least one number\n— Met\nAt least one special character\n— Met"
+    }
+  },
+  "registration": {
+    "path": "/onboarding",
+    "alert": null,
+    "toast": "Ibimina.\nLanguage\n🇬🇧 English\n🇷🇼 Ikinyarwanda\nlayout.check.1794238449888@example.com\nSign out\nOne active group per account\nSet up your saving group\n\nCreate a new ibimina and invite members, or join an existing group with the invitation code from your group admin.\n\nCreate a group\nJoin with a code\nGroup name *\nDescription\nContribution amount (RWF) *\nFrequency *\nMonthly\nWeekly\nLoan interest (flat %) *\nMax loan multiplier *\nLoan cap = total contributed × multiplier\nLoan term (days) *\nYou will become the group administrator. Loans will require approval from two admins once your group has two or more.\nCreate group\nAccount created. Set up or join your saving group.",
+    "heading": "Set up your saving group"
+  }
+}

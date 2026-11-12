@@ -1,0 +1,19 @@
+{
+  "name": "ibimina-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saving groups manager with ledger-backed simulated money and AI-assisted monthly reports",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed:demo": "npm --prefix server run seed:demo",
+    "seed:admin": "npm --prefix server run seed:admin",
+    "reset:dev": "npm --prefix server run reset:dev --",
+    "reconcile": "npm --prefix server run reconcile",
+    "migrate:multi-group": "npm --prefix server run migrate:multi-group",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "build": "npm --prefix client run build"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-brand: #2563eb;
+  --color-brand-strong: #1d4ed8;
+  --color-brand-soft: #eff6ff;
+  --color-brand-border: #bfdbfe;
+  --color-navy: #172554;
+  --color-canvas: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-muted: #64748b;
+  --color-muted-soft: #94a3b8;
+  --color-line: #e2e8f0;
+  --color-line-soft: #f1f5f9;
+  --color-success: #16a34a;
+  --color-success-strong: #15803d;
+  --color-warning: #d97706;
+  --color-warning-strong: #b45309;
+  --color-danger: #dc2626;
+  --color-danger-strong: #b91c1c;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-canvas text-navy antialiased;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+::selection {
+  @apply bg-brand-soft text-navy;
+}
+
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-surface;
+}
+
+.card {
+  @apply rounded-xl border border-line bg-surface shadow-sm;
+}
+
+.table-shell {
+  @apply overflow-x-auto rounded-xl border border-line bg-surface;
+}
+
+.table-base {
+  @apply min-w-full divide-y divide-line text-sm;
+}
+
+.table-base thead {
+  @apply bg-canvas text-left text-xs font-semibold uppercase tracking-wide text-muted;
+}
+
+.table-base th {
+  @apply px-4 py-3 whitespace-nowrap;
+}
+
+.table-base td {
+  @apply px-4 py-3 align-middle;
+}
+
+.table-base tbody {
+  @apply divide-y divide-line-soft;
+}
+
+.table-base tbody tr {
+  @apply transition-colors;
+}
+
+.table-base tbody tr:hover {
+  @apply bg-brand-soft/50;
+}
+
+.auth-shell {
+  color-scheme: light;
+}
+
+.auth-form-enter {
+  animation: auth-form-in 260ms ease-out both;
+}
+
+@keyframes auth-form-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.dialog-enter {
+  animation: dialog-in 160ms ease-out both;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.auth-input:-webkit-autofill,
+.auth-input:-webkit-autofill:hover,
+.auth-input:-webkit-autofill:focus,
+.auth-input:-webkit-autofill:active {
+  -webkit-text-fill-color: #172554;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset;
+  caret-color: #172554;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-slide,
+  .auth-form-enter,
+  .dialog-enter {
+    animation: none !important;
+    transition: none !important;
+  }
+}

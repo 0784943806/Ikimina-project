@@ -1,0 +1,38 @@
+{
+  "name": "saving-groups-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed:admin": "node src/scripts/createPlatformAdmin.js",
+    "seed:demo": "node src/scripts/seedDemo.js",
+    "reset:dev": "node src/scripts/resetDevelopmentData.js",
+    "migrate:multi-group": "node src/scripts/migrateMultiGroup.js",
+    "reconcile": "node src/scripts/reconcileBalances.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:gemini": "node test-gemini-connection.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^2.32.0",
+    "axios": "^1.21.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.1",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.7",
+    "morgan": "^1.12.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.3.0",
+    "supertest": "^7.3.1",
+    "vitest": "^5.0.5"
+  }
+}

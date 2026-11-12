@@ -1,0 +1,542 @@
+{
+  "login-desktop": {
+    "viewport": {
+      "width": 1440,
+      "height": 900,
+      "dpr": 1
+    },
+    "page": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 900,
+      "clientHeight": 900
+    },
+    "card": {
+      "rect": {
+        "top": 140,
+        "bottom": 760,
+        "left": 195,
+        "right": 1245,
+        "width": 1050,
+        "height": 620
+      },
+      "clientHeight": 618,
+      "scrollHeight": 618,
+      "overflowY": "hidden",
+      "fits": true
+    },
+    "formSlide": {
+      "display": "block",
+      "rect": {
+        "top": 141,
+        "bottom": 759,
+        "left": 196,
+        "right": 720,
+        "width": 524,
+        "height": 618
+      }
+    },
+    "formCol": {
+      "rect": {
+        "top": 281,
+        "bottom": 619,
+        "left": 258,
+        "right": 658,
+        "width": 400,
+        "height": 338
+      },
+      "clientHeight": 338,
+      "scrollHeight": 338,
+      "fits": true
+    },
+    "welcome": {
+      "display": "block",
+      "rect": {
+        "top": 141,
+        "bottom": 759,
+        "left": 720,
+        "right": 1244,
+        "width": 524,
+        "height": 618
+      },
+      "innerClientHeight": 618,
+      "innerScrollHeight": 618,
+      "innerFits": true
+    },
+    "image": {
+      "rect": {
+        "top": 331.6,
+        "bottom": 541.6,
+        "left": 842,
+        "right": 1122,
+        "width": 280,
+        "height": 210
+      },
+      "complete": true,
+      "naturalWidth": 200,
+      "naturalHeight": 150,
+      "source": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%2048"
+    },
+    "submit": {
+      "text": "Sign In",
+      "rect": {
+        "top": 535,
+        "bottom": 579,
+        "left": 258,
+        "right": 658,
+        "width": 400,
+        "height": 44
+      }
+    }
+  },
+  "register-desktop": {
+    "viewport": {
+      "width": 1440,
+      "height": 900,
+      "dpr": 1
+    },
+    "page": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "scrollHeight": 900,
+      "clientHeight": 900
+    },
+    "card": {
+      "rect": {
+        "top": 140,
+        "bottom": 760,
+        "left": 195,
+        "right": 1245,
+        "width": 1050,
+        "height": 620
+      },
+      "clientHeight": 618,
+      "scrollHeight": 618,
+      "overflowY": "hidden",
+      "fits": true
+    },
+    "formSlide": {
+      "display": "block",
+      "rect": {
+        "top": 141,
+        "bottom": 759,
+        "left": 720,
+        "right": 1244,
+        "width": 524,
+        "height": 618
+      }
+    },
+    "formCol": {
+      "rect": {
+        "top": 164,
+        "bottom": 736,
+        "left": 782,
+        "right": 1182,
+        "width": 400,
+        "height": 572
+      },
+      "clientHeight": 572,
+      "scrollHeight": 572,
+      "fits": true
+    },
+    "welcome": {
+      "display": "block",
+      "rect": {
+        "top": 141,
+        "bottom": 759,
+        "left": 196,
+        "right": 720,
+        "width": 524,
+        "height": 618
+      },
+      "innerClientHeight": 618,
+      "innerScrollHeight": 618,
+      "innerFits": true
+    },
+    "image": {
+      "rect": {
+        "top": 331.6,
+        "bottom": 541.6,
+        "left": 318,
+        "right": 598,
+        "width": 280,
+        "height": 210
+      },
+      "complete": true,
+      "naturalWidth": 200,
+      "naturalHeight": 150,
+      "source": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%2048"
+    },
+    "submit": {
+      "text": "Create Account",
+      "rect": {
+        "top": 652,
+        "bottom": 696,
+        "left": 782,
+        "right": 1182,
+        "width": 400,
+        "height": 44
+      }
+    }
+  },
+  "login-compact": {
+    "viewport": {
+      "width": 1280,
+      "height": 600,
+      "dpr": 1
+    },
+    "page": {
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "scrollHeight": 600,
+      "clientHeight": 600
+    },
+    "card": {
+      "rect": {
+        "top": 16,
+        "bottom": 584,
+        "left": 115,
+        "right": 1165,
+        "width": 1050,
+        "height": 568
+      },
+      "clientHeight": 566,
+      "scrollHeight": 566,
+      "overflowY": "hidden",
+      "fits": true
+    },
+    "formSlide": {
+      "display": "block",
+      "rect": {
+        "top": 17,
+        "bottom": 583,
+        "left": 116,
+        "right": 640,
+        "width": 524,
+        "height": 566
+      }
+    },
+    "formCol": {
+      "rect": {
+        "top": 131,
+        "bottom": 469,
+        "left": 178,
+        "right": 578,
+        "width": 400,
+        "height": 338
+      },
+      "clientHeight": 338,
+      "scrollHeight": 338,
+      "fits": true
+    },
+    "welcome": {
+      "display": "block",
+      "rect": {
+        "top": 17,
+        "bottom": 583,
+        "left": 640,
+        "right": 1164,
+        "width": 524,
+        "height": 566
+      },
+      "innerClientHeight": 566,
+      "innerScrollHeight": 566,
+      "innerFits": true
+    },
+    "image": {
+      "rect": {
+        "top": 208.6,
+        "bottom": 364.6,
+        "left": 762,
+        "right": 1042,
+        "width": 280,
+        "height": 156
+      },
+      "complete": true,
+      "naturalWidth": 200,
+      "naturalHeight": 150,
+      "source": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%2048"
+    },
+    "submit": {
+      "text": "Sign In",
+      "rect": {
+        "top": 385,
+        "bottom": 429,
+        "left": 178,
+        "right": 578,
+        "width": 400,
+        "height": 44
+      }
+    }
+  },
+  "register-compact": {
+    "viewport": {
+      "width": 1280,
+      "height": 600,
+      "dpr": 1
+    },
+    "page": {
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "scrollHeight": 600,
+      "clientHeight": 600
+    },
+    "card": {
+      "rect": {
+        "top": 16,
+        "bottom": 584,
+        "left": 115,
+        "right": 1165,
+        "width": 1050,
+        "height": 568
+      },
+      "clientHeight": 566,
+      "scrollHeight": 569,
+      "overflowY": "hidden",
+      "fits": false
+    },
+    "formSlide": {
+      "display": "block",
+      "rect": {
+        "top": 17,
+        "bottom": 583,
+        "left": 640,
+        "right": 1164,
+        "width": 524,
+        "height": 566
+      }
+    },
+    "formCol": {
+      "rect": {
+        "top": 14,
+        "bottom": 586,
+        "left": 702,
+        "right": 1102,
+        "width": 400,
+        "height": 572
+      },
+      "clientHeight": 572,
+      "scrollHeight": 572,
+      "fits": true
+    },
+    "welcome": {
+      "display": "block",
+      "rect": {
+        "top": 17,
+        "bottom": 583,
+        "left": 116,
+        "right": 640,
+        "width": 524,
+        "height": 566
+      },
+      "innerClientHeight": 566,
+      "innerScrollHeight": 566,
+      "innerFits": true
+    },
+    "image": {
+      "rect": {
+        "top": 208.6,
+        "bottom": 364.6,
+        "left": 238,
+        "right": 518,
+        "width": 280,
+        "height": 156
+      },
+      "complete": true,
+      "naturalWidth": 200,
+      "naturalHeight": 150,
+      "source": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%2048"
+    },
+    "submit": {
+      "text": "Create Account",
+      "rect": {
+        "top": 502,
+        "bottom": 546,
+        "left": 702,
+        "right": 1102,
+        "width": 400,
+        "height": 44
+      }
+    }
+  },
+  "login-mobile": {
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "dpr": 1
+    },
+    "page": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 844,
+      "clientHeight": 844
+    },
+    "card": {
+      "rect": {
+        "top": 238,
+        "bottom": 606,
+        "left": 16,
+        "right": 374,
+        "width": 358,
+        "height": 368
+      },
+      "clientHeight": 366,
+      "scrollHeight": 366,
+      "overflowY": "hidden",
+      "fits": true
+    },
+    "formSlide": {
+      "display": "block",
+      "rect": {
+        "top": 239,
+        "bottom": 605,
+        "left": 17,
+        "right": 373,
+        "width": 356,
+        "height": 366
+      }
+    },
+    "formCol": {
+      "rect": {
+        "top": 253,
+        "bottom": 591,
+        "left": 37,
+        "right": 353,
+        "width": 316,
+        "height": 338
+      },
+      "clientHeight": 338,
+      "scrollHeight": 338,
+      "fits": true
+    },
+    "welcome": {
+      "display": "none",
+      "rect": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "innerClientHeight": 0,
+      "innerScrollHeight": 0,
+      "innerFits": true
+    },
+    "image": {
+      "rect": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "complete": true,
+      "naturalWidth": 200,
+      "naturalHeight": 150,
+      "source": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%2048"
+    },
+    "submit": {
+      "text": "Sign In",
+      "rect": {
+        "top": 511,
+        "bottom": 555,
+        "left": 37,
+        "right": 353,
+        "width": 316,
+        "height": 44
+      }
+    }
+  },
+  "register-mobile": {
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "dpr": 1
+    },
+    "page": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "scrollHeight": 844,
+      "clientHeight": 844
+    },
+    "card": {
+      "rect": {
+        "top": 71,
+        "bottom": 773,
+        "left": 16,
+        "right": 374,
+        "width": 358,
+        "height": 702
+      },
+      "clientHeight": 700,
+      "scrollHeight": 700,
+      "overflowY": "hidden",
+      "fits": true
+    },
+    "formSlide": {
+      "display": "block",
+      "rect": {
+        "top": 72,
+        "bottom": 772,
+        "left": 17,
+        "right": 373,
+        "width": 356,
+        "height": 700
+      }
+    },
+    "formCol": {
+      "rect": {
+        "top": 86,
+        "bottom": 758,
+        "left": 37,
+        "right": 353,
+        "width": 316,
+        "height": 672
+      },
+      "clientHeight": 672,
+      "scrollHeight": 672,
+      "fits": true
+    },
+    "welcome": {
+      "display": "none",
+      "rect": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "innerClientHeight": 0,
+      "innerScrollHeight": 0,
+      "innerFits": true
+    },
+    "image": {
+      "rect": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "complete": true,
+      "naturalWidth": 200,
+      "naturalHeight": 150,
+      "source": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%2048"
+    },
+    "submit": {
+      "text": "Create Account",
+      "rect": {
+        "top": 680,
+        "bottom": 724,
+        "left": 37,
+        "right": 353,
+        "width": 316,
+        "height": 44
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none" role="img" aria-labelledby="authCommunityTitle">
+  <title id="authCommunityTitle">Savings group members reviewing a shared ledger</title>
+  <circle cx="320" cy="246" r="206" fill="#FFFFFF" opacity="0.62"/>
+  <circle cx="320" cy="246" r="192" stroke="#BFDBFE" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <path d="M168 356V246a152 152 0 0 1 304 0v110" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  <rect x="-13" y="-13" width="26" height="26" transform="translate(112 246) rotate(45)" stroke="#D97706" stroke-width="3" opacity="0.4"/>
+  <rect x="-7" y="-7" width="14" height="14" transform="translate(112 194) rotate(45)" stroke="#BFDBFE" stroke-width="3"/>
+  <rect x="-13" y="-13" width="26" height="26" transform="translate(528 246) rotate(45)" stroke="#D97706" stroke-width="3" opacity="0.4"/>
+  <rect x="-7" y="-7" width="14" height="14" transform="translate(528 298) rotate(45)" stroke="#BFDBFE" stroke-width="3"/>
+  <circle cx="320" cy="206" r="21" fill="#172554"/>
+  <path d="M286 320v-28a34 34 0 0 1 68 0v28z" fill="#BFDBFE" stroke="#2563EB" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="190" cy="252" r="23" fill="#172554"/>
+  <path d="M146 360v-36a44 44 0 0 1 88 0v36z" fill="#2563EB"/>
+  <path d="M178 288l12 12 12-12" stroke="#EFF6FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224 306c20 12 34 26 54 32" stroke="#1D4ED8" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="280" cy="339" r="7" fill="#172554"/>
+  <circle cx="450" cy="252" r="23" fill="#172554"/>
+  <path d="M406 360v-36a44 44 0 0 1 88 0v36z" fill="#1D4ED8"/>
+  <path d="M438 288l12 12 12-12" stroke="#EFF6FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M416 306c-20 12-34 26-54 32" stroke="#2563EB" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="360" cy="339" r="7" fill="#172554"/>
+  <ellipse cx="320" cy="398" rx="158" ry="16" fill="#172554" opacity="0.07"/>
+  <path d="M162 350a158 44 0 0 0 316 0v20a158 44 0 0 1-316 0z" fill="#BFDBFE"/>
+  <ellipse cx="320" cy="350" rx="158" ry="44" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+  <ellipse cx="320" cy="350" rx="74" ry="22" fill="#BFDBFE" stroke="#1D4ED8" stroke-width="3"/>
+  <ellipse cx="320" cy="350" rx="56" ry="14" fill="#2563EB" opacity="0.14"/>
+  <g transform="rotate(-5 320 338)">
+    <rect x="284" y="312" width="74" height="52" rx="7" fill="#FFFFFF" stroke="#172554" stroke-width="3"/>
+    <path d="M344 312h8v18l-4-4-4 4z" fill="#D97706"/>
+    <path d="M296 330h44M296 340h38M296 350h30" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="236" cy="351" rx="18" ry="6.5" fill="#B45309"/>
+  <ellipse cx="236" cy="344" rx="18" ry="6.5" fill="#D97706"/>
+  <ellipse cx="236" cy="337" rx="18" ry="6.5" fill="#D97706" stroke="#B45309" stroke-width="2"/>
+  <ellipse cx="230" cy="335" rx="6" ry="2" fill="#EFF6FF" opacity="0.35"/>
+  <circle cx="274" cy="326" r="10" fill="#D97706" stroke="#B45309" stroke-width="2"/>
+  <circle cx="271" cy="323" r="3.2" fill="#EFF6FF" opacity="0.3"/>
+  <circle cx="148" cy="150" r="4" fill="#BFDBFE"/>
+  <circle cx="492" cy="150" r="3" fill="#D97706" opacity="0.55"/>
+  <circle cx="470" cy="188" r="4" fill="#BFDBFE"/>
+  <path d="M160 438l20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16" stroke="#BFDBFE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="-5" y="-5" width="10" height="10" transform="translate(200 452) rotate(45)" fill="#D97706" opacity="0.45"/>
+  <rect x="-5" y="-5" width="10" height="10" transform="translate(320 452) rotate(45)" fill="#D97706" opacity="0.45"/>
+  <rect x="-5" y="-5" width="10" height="10" transform="translate(440 452) rotate(45)" fill="#D97706" opacity="0.45"/>
+</svg>
